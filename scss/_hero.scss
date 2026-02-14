@@ -1,0 +1,130 @@
+.hero-section {
+    padding: 109px 0 100px;
+}
+
+
+.hero {
+    @include Display($items: flex-start, $space: space-between, $gap: 40px);
+    padding: 0 24px;
+}
+
+.hero_left-wrapper {
+    padding-top: 81px;
+}
+
+.hero_title {
+    @include TextStyle($FW: 600, $FS: 52px, $LH: 125%, $CLR: $title-color, $MB: 40px);
+}
+
+.text_wrapper {
+    max-width: 525px;
+    margin-bottom: 40px;
+}
+
+.hero_text {
+    @include TextStyle($FW: 400, $FS: 16px, $LH: 150%, $CLR: $text-color, $MB: 0px);
+}
+
+.hero_link {
+    @include TextStyle($FW: 700, $FS: 16px, $LH: 150%, $CLR: $color-black, $MB: 0px);
+    
+    &:hover {
+        border-bottom: 3px solid $color-line;
+        transform: scale(1.1);
+        transition: transform 0.3s;
+    }
+}
+
+.hero__img {
+    border-radius: 20px;
+}
+
+.desktop-img {
+    display: block;
+}
+
+.laptop-img {
+    display: none;
+}
+
+@media (max-width: 1024px) {
+    .hero {
+        @include Display($items: center, $space: center, $gap: 40px, $direction: column);
+        text-align: center; 
+    }
+    
+    .hero_title {
+        @include TextStyle($FW: 600, $FS: 44px, $LH: 125%, $CLR: $title-color, $MB: 49px);
+        text-align: center;
+    }
+    
+    .hero_text {
+        @include TextStyle($FW: 400, $FS: 16px, $LH: 150%, $CLR: $text-color, $MB: 44px);
+        text-align: center;
+    }
+    
+    .hero_link {
+        @include TextStyle($FW: 700, $FS: 16px, $LH: 150%, $CLR: $color-black, $MB: 72px);
+        
+        &:hover {
+            border-bottom: 3px solid $color-line;
+            transform: scale(1.1);
+            transition: transform 0.3s;
+        }
+    }
+    
+    .hero_left-wrapper {
+        padding-top: 0;
+        text-align: center; 
+    }
+    
+    .text_wrapper {
+        max-width: 525px;
+        margin-bottom: 40px;
+        text-align: center;
+        margin-left: 60px;
+    }
+    
+    .desktop-img {
+        display: none;
+    }
+    
+    .laptop-img {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 760px) {
+    .hero {
+        @include Display($items: center, $space: center, $gap: 40px, $direction: column);
+        text-align:center;
+    }
+    
+    .hero_left-wrapper {
+        padding-top: 0;
+        text-align: center; 
+    }
+    
+    .text_wrapper {
+        max-width: 525px;
+        margin-bottom: 40px;
+        text-align: center;
+        margin-right: 60px;
+    }
+    
+    .desktop-img {
+        display: none;
+    }
+    
+    .laptop-img {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin-top: 20px;
+    }
+}
+
+

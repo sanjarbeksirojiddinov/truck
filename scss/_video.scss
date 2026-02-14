@@ -1,0 +1,47 @@
+.video-section{
+    margin-bottom: 166px;
+    // margin: 0 auto;
+
+}
+
+.video_img{
+    display: block;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.tablet_img{
+    display: none;
+}
+
+.mobile_img{
+    display: none;
+}
+
+@media (max-width:1000px){
+.video_img{
+    display: none;
+}
+
+.tablet_img{
+    display: block;
+    max-width: 100%;
+    margin: 0 auto;
+    height: auto;
+}
+}
+
+@media (max-width: 500px){
+
+    .tablet_img{
+    display: none;
+}
+
+.mobile_img{
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+    height: auto;
+}
+
+}

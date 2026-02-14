@@ -1,0 +1,157 @@
+.search-section{
+    padding: 67px 0px;
+    max-width: 1240px;
+    box-shadow: 0px 4px 20px 0px #00000080;
+    border-radius: 20px;
+    margin: 0 auto;
+    margin-bottom: 67px;
+    
+    
+}
+
+.search{
+    @include Display($items: center, $space: center, $gap: 40px);
+    padding: 0 24px;
+}
+
+
+
+
+.card_item{
+    padding: 50px 60px 0;
+}
+
+.card_title{
+    @include TextStyle($FW: 600, $FS: 20px, $LH: 135%, $CLR: $title-color, $MB: 16px);
+    text-align: start;
+    
+}
+
+.card_text-wrapper{
+    @include TextStyle($FW: 400, $FS: 16px, $LH: 150%, $CLR: $text-color, $MB: 0px);
+    max-width: 225px;
+    
+}
+
+.card_img{
+    margin-bottom: 24px;
+}
+
+.card_list {
+    display: flex;
+    gap: 40px; 
+}
+
+.card_item {
+    position: relative;
+    padding-right: 20px;
+}
+
+.card_item::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0; 
+    width: 1px; 
+    height: 100%; 
+    background-color:$title-color; 
+}
+
+.card_item:last-child::after {
+    display: none;
+}
+
+
+@media (max-width: 1024px) {
+    .card_list {
+        @include Display($items: center, $space: center, $gap: 30px, $direction: column);
+        max-width: 100%;
+        
+    }
+    
+    .search{
+        padding: 0 24px;
+    }
+    
+    .search-section{
+        margin: 0 auto;
+        max-width: 1240px;
+        box-shadow: none;
+        border-radius: 20px;
+        margin-bottom: 67px;
+    }
+    
+    .card_item {
+        @include Display($items: center, $space: center, $gap: 16px, $direction: column); 
+        max-width: 100%;
+        border-radius: 20px;
+        box-shadow: 0px 4px 20px 0px #00000080;
+    }
+    
+    .card_title{
+        @include TextStyle($FW: 600, $FS: 20px, $LH: 135%, $CLR: $title-color, $MB: 20px);
+        text-align: start;
+        
+    }
+    
+    .card_text-wrapper{
+        @include TextStyle($FW: 400, $FS: 16px, $LH: 150%, $CLR: $text-color, $MB: 40px);
+        max-width: 225px;
+        
+    }
+    
+    .card_item{
+        @include Display($items: start, $space: center, $gap: 16px, $direction: row); 
+        
+    }
+    
+    .card_text-wrapper {
+        @include Display($items: center, $space: center, $direction: column, $gap: 8px); 
+        max-width: 90%;
+    }
+    .card_item::after{
+        display: none;
+    }
+}
+
+
+
+@media (max-width: 760px){
+    
+    .search{
+        padding: 0 24px;
+    }
+    
+    .search-section{
+        margin: 0 auto;
+        box-shadow: 0px 4px 20px 0px #00000080;
+        margin-bottom: 67px;
+        
+    }
+    
+    
+    .card_list{
+        @include Display($items: stretch, $space: center, $gap: 30px, $direction: column);
+        width: 100%;
+        padding: 0 24px;               
+    }
+    
+    
+    .card_item{
+        @include Display($items: start, $space: start, $gap: 16px, $direction:column);
+        max-width: 100%;          
+        padding: 10px 32px 10px ;     
+        margin-bottom: 32px;
+        box-shadow: none;   
+    }
+    
+    .card_text-wrapper{
+        @include Display($items: center, $space: center, $direction: column, $gap: 8px);
+        max-width:  100%;
+    }
+    
+    .card_item::after{
+        display: none;
+    }
+    
+}

@@ -1,0 +1,122 @@
+.site{
+    background-color: $color-footer;
+    padding: 59px 234px 70px 95px;
+    @include Display($items: center, $space: center, $direction: row, $gap: 50px);
+    
+}
+
+.footter_logo{
+    margin-bottom:  100px;
+}
+
+
+.icon{
+    margin-bottom: 60px;
+}
+
+.footter_link-wrapper{
+    @include Display($items: flex-start, $space: center, $direction: row, $gap: 50px);
+    
+}
+
+.footter_text{
+    @include TextStyle($FW: 600,$FS: 13px,$LH: 150%,$CLR: $color-white,$MB: 16px);
+    gap: 50px;
+    &:hover{
+        color: $color-btn;
+        transition: all 0.3s;
+    }
+}
+
+
+
+.input-label{
+    position: relative;
+    width: 100%;
+}
+
+.footer_inp{
+    padding: 16px 159px 16px 19px;
+    background-color: $color-btn;
+    color: $color-black;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    outline: none;
+    box-sizing: border-box;
+    
+    @include TextStyle($FW: 500,$FS: 13px,$LH: 150%,$CLR: $color-white,$MB: 0px);
+    
+    &::placeholder{
+        color: $color-white;
+    }
+    
+    &:focus {
+        border: 1px solid $color-btn; 
+        box-shadow:  0 0 10px $color-black;
+        cursor: pointer;
+    }
+}
+
+.input-arrow{
+    position: absolute;
+    right: 19px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    pointer-events: none;
+}
+
+
+
+@media (max-width:1163px){
+    .site{
+        padding: 30px 50px 112px 64px;
+    }
+    
+    .footter_link-wrapper{
+        @include Display($items: flex-start, $space: center, $direction: row, $gap: 50px);
+        
+    }
+}
+
+
+
+
+@media (max-width:888px){
+    
+    .site{
+        padding: 14px 40px;
+        @include Display($items: flex-start, $space: flex-start, $direction: column, $gap: 30px);
+    }
+    
+    .footter_logo{
+        margin: 0;
+    }
+    
+    .footter_link-wrapper{
+        width: 100%;
+        @include Display($items: flex-start, $space: space-between, $direction: row, $gap: 40px);
+    }
+    
+    .input-label{
+        flex: 1;              
+        min-width: 200px;    
+        max-width: 280px;
+    }
+    
+    .icon_last-wrapper{
+        width: 100%;
+        @include Display($items: center, $space: flex-start, $direction: row, $gap: 16px);
+        flex-wrap: wrap;
+    }
+    
+    .footer_inp{
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+
+
+

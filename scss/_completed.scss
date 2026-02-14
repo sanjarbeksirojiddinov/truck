@@ -1,0 +1,113 @@
+.completed{
+    padding: 0 20px;
+}
+
+.completed-section{
+    margin-bottom: 80px;
+}
+
+.completed_title{
+    @include TextStyle($FW: 600, $FS: 48px, $LH: 123%, $CLR: $title-color, $MB: 32px);
+    
+}
+
+.completed_text-wrapper{
+    max-width: 667px;
+}
+
+.completed_text{
+    @include TextStyle($FW: 400, $FS: 16px, $LH: 150%, $CLR: $text-color, $MB: 40px);
+    
+}
+
+.card_wrapper{
+    @include Display($items: center, $space: space-between, $direction: row, $gap: 32px); 
+    
+}
+.completed_img{
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+
+.completed_img{
+    display: block;
+}
+
+
+.card_1-img{
+    display: none;
+}
+
+.completed_card{
+    width: 393px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px 0px #00000060;
+    margin: 0 auto;
+}
+
+.completed_content-wrapper{
+    text-align: start;
+    margin: 0 auto;
+    padding: 24px 32px;
+}
+
+.card_title{
+    @include TextStyle($FW: 600, $FS: 20px, $LH: 135%, $CLR: $title-color, $MB: 16px);
+    
+}
+
+.card_text-wrapper{
+    @include TextStyle($FW: 400, $FS: 16px, $LH: 150%, $CLR: $text-color, $MB: 32px);
+    max-width: 291px;
+    
+}
+
+@media (max-width: 1237px){
+    .completed-section{
+        margin-top: 69px;
+        margin-bottom: 44px;
+    }
+    
+    
+    .completed_title{
+        @include TextStyle($FW: 600, $FS: 44px, $LH: 125%, $CLR: $title-color, $MB:32px);
+        
+    }
+    .card_wrapper{
+        @include Display($items: center, $space: center, $direction: column, $gap: 32px); 
+        
+    }
+    
+    .completed_card{
+        width:100%;
+        border-radius: 10px;
+        box-shadow: 0px 4px 15px 0px #00000060;
+        margin: 0 auto;
+    }
+    .completed_card:nth-child(3){
+        display: none;
+    }
+    .completed_img{
+        display: none;
+    }
+    
+    
+    .card_1-img{
+        display: block;
+        width: 100%;
+        height: auto;
+        border-top-right-radius: 10px;
+        border-top-left-radius: 10px;
+    }
+    
+    .card_title{
+        @include TextStyle($FW: 600, $FS: 20px, $LH: 135%, $CLR: $title-color, $MB: 16px);
+        text-align: start;
+        
+    }
+    
+    .card_text-wrapper{
+        @include TextStyle($FW: 400, $FS: 16px, $LH: 150%, $CLR: $text-color, $MB: 32px);
+        text-align: start;
+    }
+}
